@@ -1,0 +1,118 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0px;
+}
+
+main{
+    max-width: 1000px;
+    width: 80%;
+    margin: auto;
+    background-color: bisque;
+    padding: 10px;
+}
+
+nav ul{
+    display: grid;
+    grid-template-columns: 100px 100px;
+    list-style: none;
+    gap: 3px;
+    padding: 0px;
+}
+
+nav ul li{
+    background-color: blueviolet;
+    text-align: center;
+    padding: 5px 10px;
+}
+
+nav ul a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+nav ul li:hover{
+    background-color: indianred;
+}
+
+header{
+    padding: 50px 0px 0px 0px;
+}
+
+/* posizion */
+
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: black;
+    z-index: 10;
+    display: grid;
+    grid-template-columns: 1fr 50px;
+    align-items: center;
+}
+#elso{
+    border: 1px solid brown;
+    padding: 10px;
+    position: relative; /* amihez képest akarom elhelyezni az abszolutatat arra kel elhelyezni a relativat */
+}
+
+#elso span{
+    position: absolute;
+    color: red;
+    font-weight: bold;
+    font-size: 30px;
+    right: 10px;
+    bottom: 10px;
+}
+.kosar{
+    color: red;
+    position: relative;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    align-content: center;
+    background-color: white;
+    border: solid 1px rgb(0, 0, 0);
+    border-radius: 5px;
+}
+
+.kosar span{
+    z-index: 11;
+    position: absolute;
+    top: 4px;
+    right: 4px;
+}
+
+img{
+    width: 100%;
+}
+
+section{
+    width: 500px;
+    height: 380px;
+    background-color: aqua;
+    position: relative;
+}
+
+section img{
+    width: 500px;
+    height: 300px;
+}
+
+section span{
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background-color: aqua;
+    padding: 5px;
+    border-radius: 5px;
+}
+section h2{
+    margin: 10px 0px 5px 10px;
+}
+section p{
+    text-indent: 10px;
+}
